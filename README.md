@@ -1,14 +1,14 @@
 ## Hi there 👋
 
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lokeshnangili&label=Profile%20views&color=0e75b6&style=flat" alt="lokeshnangili" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=lokeshnangili" alt="lokeshnangili" /></a> </p>
 
-- 🌱 I’m currently learning **ai and ml**
+- 🌱 I’m currently learning **AI and ML**
 
-- 💬 Ask me about **ai**
+- 💬 Ask me about **AI**
 
 - 📫 How to reach me **lokeshnangili@gmail.com**
 
