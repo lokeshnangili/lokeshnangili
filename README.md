@@ -1,16 +1,16 @@
-
 # Hi, I'm Lokesh 👋
 
-Final-year B.Tech student in AI & ML, building practical AI applications.
+Final-year B.Tech student in AI & ML, building Gen AI and agentic applications.
 
 ## Projects
-- **[Company Knowledge Assistant](https://github.com/lokeshnangili/knowledge-assistant)**: RAG app that answers policy questions with sources. [Live demo](https://knowledge-assistant-jtzfbyag848gayvmvcnyey.streamlit.app/)
-- **[Resume Screening System](https://github.com/lokeshnangili/resume-screening-ai)**: ranks resumes using TF-IDF and cosine similarity
+- [**AI Customer Support Agent**](https://github.com/lokeshnangili/ai_customer_support_agent): tool calling, RAG, LangGraph memory and human approval
+- [**LLM Evaluation Platform**](https://github.com/lokeshnangili/llm_evals_platform): LLM-as-judge scoring, source checks and latency tracking for RAG apps
+- [**Company Knowledge Assistant**](https://github.com/lokeshnangili/knowledge-assistant): answers policy questions with sources ([live demo](PASTE_DEMO_LINK))
+- [**AI Interviewer Platform**](https://github.com/lokeshnangili/ai-interviewer-platform): resume analysis, interview questions and answer evaluation
 
 ## Skills
-Python, SQL, RAG, ChromaDB, Streamlit, FastAPI, Git
+Python, SQL, RAG, LangGraph, ChromaDB, FastAPI, Streamlit, Docker, Git
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/lokeshnangili14) | lokeshnangili@gmail.com
-
-Open to internships and fresher roles in AI/ML.
+Open to internships and fresher roles in Gen AI and AI/ML.
+lokeshnangili@gmail.com
